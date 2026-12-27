@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+requests
+beautifulsoup4
+pydantic
+pydantic-settings
+python-dotenv
+google-genai
+groq
+sqlalchemy
+apscheduler
+httpx
+pytest
+alembic

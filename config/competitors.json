@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Stripe",
+    "base_url": "https://stripe.com",
+    "keywords": [
+      "pricing",
+      "AI",
+      "payments",
+      "fraud",
+      "billing",
+      "product",
+      "hiring"
+    ],
+    "pages": {
+      "pricing": ["https://stripe.com/pricing"],
+      "product": ["https://stripe.com/payments", "https://stripe.com/billing"],
+      "careers": ["https://stripe.com/jobs"],
+      "blog": ["https://stripe.com/blog"]
+    }
+  }
+]
